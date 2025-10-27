@@ -1,0 +1,7 @@
+Hello World!
+
+This is my first GitHub repository.
+Created using a batch file automation script.
+
+Date: %date%
+Time: %time%
